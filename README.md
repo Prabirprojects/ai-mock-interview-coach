@@ -1,6 +1,7 @@
 # AI Mock Interview Coach (STT + TTS)
 
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![CI](https://github.com/Prabirprojects/ai-mock-interview-coach/actions/workflows/ci.yml/badge.svg)](https://github.com/Prabirprojects/ai-mock-interview-coach/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Local AI Models](https://img.shields.io/badge/Local%20AI%20Models-Zero-8A2BE2)](#architecture)
 
