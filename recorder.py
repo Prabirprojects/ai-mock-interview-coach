@@ -7,8 +7,6 @@ import threading
 import wave
 from dataclasses import dataclass
 
-import sounddevice as sd
-
 
 @dataclass(frozen=True)
 class RecordingResult:
@@ -35,6 +33,8 @@ def record_until_enter(
     block_frames: int = 512,
 ) -> RecordingResult:
     """Record mono PCM16 audio from the microphone until the user presses Enter."""
+    import sounddevice as sd
+
     chunks: list[bytes] = []
     lock = threading.Lock()
     stop_event = threading.Event()
